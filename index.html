@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guava-Leaf Extract Oil Spill Dispersant</title>
+  <style>
+    :root{
+      --accent:#74A12E;
+      --bg:#f7f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --radius:14px;
+      --max-width:980px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #fbfdfe 0%, var(--bg) 100%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .container{
+      max-width:var(--max-width);
+      margin:48px auto;
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:center;
+    }
+
+    .hero{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow: 0 8px 30px rgba(12,22,34,0.06);
+    }
+
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-bottom:16px;
+    }
+    .logo{
+      width:52px;
+      height:52px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent), #5c8b2a);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:20px;
+      box-shadow: 0 6px 18px rgba(116,161,46,0.18);
+    }
+    h1{
+      margin:0 0 12px 0;
+      font-size:28px;
+      line-height:1.05;
+    }
+    p.lead{
+      margin:0 0 20px 0;
+      color:var(--muted);
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:12px;
+      margin:14px 0 18px 0;
+    }
+    .feat{
+      background:#fbfdff;
+      border:1px solid rgba(15,23,36,0.04);
+      padding:10px;
+      border-radius:10px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .cta-row{
+      display:flex;
+      gap:12px;
+      margin-top:8px;
+      align-items:center;
+    }
+    .btn{
+      background:var(--accent);
+      color:white;
+      border:none;
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:600;
+      cursor:pointer;
+      text-decoration:none;
+      display:inline-block;
+    }
+    .btn.secondary{
+      background:transparent;
+      color:var(--accent);
+      border:2px solid rgba(116,161,46,0.12);
+    }
+
+    .contact{
+      margin-top:12px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .preview{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:12px;
+      flex-direction:column;
+    }
+    .card-preview{
+      width:100%;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow: 0 14px 40px rgba(12,22,34,0.08);
+      border:1px solid rgba(12,22,34,0.03);
+      background:linear-gradient(180deg,#fff 0%, #fbfbfd 100%);
+    }
+    .card-preview img{
+      display:block;
+      width:100%;
+      height:auto;
+      object-fit:cover;
+      max-height:380px;
+    }
+    .meta{
+      padding:14px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .meta .badge{
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    /* Infographic */
+    .infographic {
+      max-width:var(--max-width);
+      margin:40px auto;
+      padding:20px;
+      text-align:center;
+    }
+
+    .infographic h2 {
+      font-size:26px;
+      margin-bottom:20px;
+      color:#0f1724;
+    }
+
+    .info-grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap:16px;
+      margin-top:20px;
+    }
+
+    .info-box {
+      background:#ffffff;
+      border:1px solid rgba(15,23,36,0.06);
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    .info-box h3 {
+      margin:0 0 8px;
+      font-size:18px;
+      color:var(--accent);
+    }
+
+    .info-box p {
+      margin:0;
+      color:#6b7280;
+    }
+
+    .info-box.full {
+      grid-column: span 2;
+    }
+
+    @media(max-width:600px){
+      .info-box.full { grid-column: span 1; }
+      .container { grid-template-columns:1fr; }
+      .preview { order:-1; }
+    }
+
+    footer{
+      text-align:center;
+      margin:32px 0 16px;
+      color:var(--muted);
+      font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container" role="main">
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="brand">
+        <div class="logo">G</div>
+        <div>
+          <div style="font-weight:700">Guava-Leaf Extract</div>
+          <div style="font-size:12px;color:var(--muted)">Natural Oil Spill Dispersant</div>
+        </div>
+      </div>
+
+      <h1>Eco-Friendly Solution for Oil Spill Dispersal</h1>
+      <p class="lead">
+        A safe, plant-based dispersant made from guava leaves — reduces oil-water surface tension and supports rapid biodegradation without harming the environment.
+      </p>
+
+      <div class="features">
+        <div class="feat">🌿 100% Natural</div>
+        <div class="feat">⚡ Effective on Oil</div>
+        <div class="feat">🧪 Scientifically Tested</div>
+        <div class="feat">🌊 Environment-Safe</div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn" href="#learn">Learn More</a>
+        <a class="btn secondary" href="#contact">Contact Us</a>
+      </div>
+
+      <div class="contact" id="contact">
+        Email: <a href="mailto:hello@example.com">hello@example.com</a> • Phone: +63 912 345 6789
+      </div>
+    </section>
+
+    <!-- IMAGE -->
+    <aside class="preview">
+      <div class="card-preview">
+        <img src="/mnt/data/Messenger_creation_1A402416-9AD2-4DDA-A88F-2755F47F3031.jpeg" alt="Guava Leaf Product">
+        <div class="meta">
+          <div>
+            <div style="font-weight:700">Guava-Leaf Extract</div>
+            <div style="font-size:12px;color:var(--muted)">Eco-Friendly Dispersant</div>
+          </div>
+          <div class="badge">Plant-Based</div>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- INFOGRAPHIC SECTION -->
+  <section class="infographic" id="learn">
+    <h2>How Guava-Leaf Extract Works as an Oil Spill Dispersant</h2>
+
+    <div class="info-grid">
+
+      <div class="info-box">
+        <h3>1. Collection</h3>
+        <p>Fresh young guava leaves are gathered and dried.</p>
+      </div>
+
+      <div class="info-box">
+        <h3>2. Extraction</h3>
+        <p>The leaves are processed to obtain highly concentrated extract.</p>
+      </div>
+
+      <div class="info-box">
+        <h3>3. Chemical Action</h3>
+        <p>Natural compounds reduce oil–water surface tension.</p>
+      </div>
+
+      <div class="info-box">
+        <h3>4. Dispersing Ability</h3>
+        <p>The extract breaks oil into tiny droplets, speeding biodegradation.</p>
+      </div>
+
+      <div class="info-box full">
+        <h3>🌊 Final Result</h3>
+        <p>
+          Oil is naturally dispersed, minimizing environmental damage
+          without toxic chemicals.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Guava-Leaf Extract — Clean Seas, Naturally.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
